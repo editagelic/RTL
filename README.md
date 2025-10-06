@@ -86,5 +86,52 @@ Login: http://localhost:8080/wp-admin
 Appearance → Themes
 Aktiviraj RTL Test Theme
 
+## Proces Izrade
+
+### 1. Docker Setup
+- Kreiran `docker-compose.yml` s WordPress i MySQL kontejnerima
+- Konfigurirane environment varijable za bazu
+- Postavljen volume mapping za `wp-content`
+
+### 2. Izrada Custom Teme
+- Kreiran folder `rtl-test-theme` u `wp-content/themes/`
+- Razvijeni template fileovi:
+  - `header.php`, `footer.php`, `sidebar.php`
+  - `template-article.php` - custom page template za article layout
+  - `template-parts/sidebar/story-box.php` - reusable sidebar component
+
+### 3. Theme Functionality (`functions.php`)
+- Registrirana podrška za `title-tag` i `post-thumbnails`
+- Enqueue-ani stylesheets i scripts
+- Registrirani header i footer meniji
+- Dodana podrška za Google Fonts (Hanken Grotesk, Roboto)
+
+### 4. Styling
+- Mobile-first CSS pristup
+- Responsive breakpoint na 992px
+- Implementiran layout:
+  - Full-width header/footer
+  - Container max-width 1440px
+  - Desktop padding 120px
+  - Article content (flex: 3) + sidebar (flex: 1)
+- Vertikalni spacing sistem (30px između elemenata)
+
+### 5. JavaScript Funkcionalnost
+- `header.js` - hamburger menu toggle za mobile navigaciju
+
+### 6. Custom Fields
+- Instaliran i konfiguriran ACF plugin
+- Kreirano custom field "nadnaslov" za article template
+- Field group povezan s Article page templateom
+
+### 7. Content Setup
+- Kreirani meniji (Primary, Footer)
+- Postavljena statična homepage
+- Dodane demo stranice s Article templateom
+
+### 8. Export i Dokumentacija
+- Exportana baza u `database/wp.sql`
+- Napisan README s setup uputama
+
 
 Napomena: Baza (database/wp.sql) već sadrži sve potrebne postavke - meniji, stranice i konfiguracija su spremni za korištenje.
