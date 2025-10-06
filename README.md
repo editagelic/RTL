@@ -7,7 +7,7 @@ WordPress Docker setup s custom RTL temom za testiranje article layouta.
 ## Quick Start
 ```bash
 # Kloniraj repo
-git clone [your-repo-url]
+git clone https://github.com/editagelic/RTL
 cd rtl-test
 
 # Pokreni Docker
