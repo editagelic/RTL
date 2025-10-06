@@ -125,12 +125,12 @@ Aktiviraj RTL Test Theme
 - Field group povezan s Article page templateom
 
 ### 7. Content Setup
-- Kreirani meniji (Primary, Footer)
+- Kreirani meniji (Primary, Footer, mobile-menu)
 - Postavljena statična homepage
 - Dodane demo stranice s Article templateom
 
 ### 8. Export i Dokumentacija
-- Exportana baza u `database/wp.sql`
+- Exportana baza u `database/database.sql`
 - Napisan README s setup uputama
 
 
